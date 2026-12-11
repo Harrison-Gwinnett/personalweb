@@ -8,7 +8,7 @@ function CurrentAge() {
   return getAge()
 }
 
-export const homeOverview = <>I&apos;m <CurrentAge />, and today my primary focus is <AarvoChip domain="tradrs.tv" icon="/history/tradrs-tv.png" />. I&apos;m also the founder of <AarvoChip />, which I continue to develop alongside it.</>
+export const homeOverview = <>I&apos;m <CurrentAge />, and today my primary focus is <AarvoChip />.</>
 
 // Passages keep the narrative flowing, with breathing room at its turning points.
 export const homeStory: ReactNode[][] = [[
@@ -26,9 +26,7 @@ export const homeStory: ReactNode[][] = [[
   <>Then the whole industry changed, and TGE became <AarvoChip domain="www.quartic.co/courses/cpd-finance/web3-crypto-and-tokens/" label="Digital Asset Institute" icon="/digital-asset-institute-logo.jpeg" />, corporate training built on everything we&apos;d learned launching tokens, for teams at the Big Four, banks and asset managers. I stepped away from that part, but I came out knowing two things.</>,
   <>I&apos;d always wanted to build and grow a technology company, and I&apos;d built a network across trading and crypto that I wanted to put to better use.</>,
 ], [
-  <><AarvoChip domain="tradrs.tv" icon="/history/tradrs-tv.png" /> brings together the relationships and experience I&apos;ve built across trading, finance and crypto. Over the years, I&apos;ve built a global network of traders, creators and communities, much of it through group chats and online communities.</>,
-  <>tradrs.tv takes that audience and turns it into a proper distribution platform, the flow of traditional finance, Bloomberg-style, rebuilt as live streaming. Finance TV for how the world actually works now.</>,
-  <><AarvoChip /> is the software I wish I&apos;d had in every business before it. Bookkeeping, data collection and compliance on autopilot, because source of funds was always a nightmare and bookkeeping wasn&apos;t much better. What I really wanted was for my numbers to tell me where to spend less and how to earn more in real time. That&apos;s aarvo.</>,
+  <><AarvoChip /> is the software I wish I&apos;d had in every business before. Bookkeeping, data collection and compliance on autopilot, because source of funds was always a nightmare and bookkeeping wasn&apos;t much better. What I really wanted was for my numbers to tell me where to spend less and how to earn more in real time. That&apos;s aarvo.</>,
   <>It&apos;s since grown into a full platform for accountancy firms, up against the likes of IRIS, Capium and Karbon. The difference is that it&apos;s two-way. Instead of running your firm in one tool and your clients&apos; books in another, like Xero or QuickBooks, it&apos;s all in one place.</>,
   <>With agents and AI doing more of the work, I think the context between a firm and its clients is going to be the most important thing there is. We&apos;re HMRC-recognised, and we&apos;re working towards Peppol and the UAE&apos;s Federal Tax Authority.</>,
   <>Aarvo UK Limited is <a href="https://register.fca.org.uk/s/firm?id=001Sk00000y4HHXIA2" target="_blank" rel="noopener noreferrer" className="history-company-link">registered as a payment services agent of Yapily Connect Ltd</a>, under FCA firm reference number 1053814.</>,

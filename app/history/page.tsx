@@ -4,7 +4,7 @@ import { baseUrl, profileJsonLd, socialImage } from '@/lib/schema'
 
 const title = 'History | Harrison Gwinnett'
 const description =
-  "Harrison Gwinnett's business history: tradrs.tv, aarvo, TGE Ventures, Digital Asset Institute, Virtual Versions and his Watchlotto exit at 22."
+  "Harrison Gwinnett's business history: Aarvo, TGE Ventures, Digital Asset Institute, Virtual Versions and his Watchlotto exit at 22."
 
 export const metadata: Metadata = {
   title: { absolute: title },

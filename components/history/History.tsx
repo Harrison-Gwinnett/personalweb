@@ -22,7 +22,6 @@ function RoleBlock({ role, subBrands }: { role: HistoryRole; subBrands: HistoryR
     <article id={`history-${role.id}`} className="role" aria-labelledby={`${role.id}-title`} tabIndex={-1}>
       <div className="role__date-row">
         <p className="role__meta">{role.dateLabel}</p>
-        {role.id === 'tradrs' && <p className="role__status">Primary focus</p>}
       </div>
       <header className="role__header">
         <div className="role__head">

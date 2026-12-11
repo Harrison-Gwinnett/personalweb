@@ -20,26 +20,11 @@ export interface HistoryRole {
 
 export const historyRoles: HistoryRole[] = [
   {
-    id: 'tradrs',
-    title: 'Founder',
-    company: 'tradrs.tv',
-    url: 'https://tradrs.tv',
-    employmentType: 'Full-time',
-    dateLabel: 'Jan 2026 – Present',
-    startDate: '2026-01',
-    endDate: null,
-    location: 'United Kingdom, London',
-    logoLabel: 't',
-    logoSrc: '/history/tradrs-tv.png',
-    summary:
-      'A finance streaming platform built for how the modern world trades, with a combined community reach of over 6 million traders across crypto, FX, CFDs, prediction markets and more.',
-  },
-  {
     id: 'aarvo',
     title: 'Founder',
     company: 'aarvo',
     url: 'https://aarvo.com',
-    employmentType: 'Developing alongside tradrs.tv',
+    employmentType: 'Full-time',
     dateLabel: 'Oct 2025 – Present',
     startDate: '2025-10',
     endDate: null,

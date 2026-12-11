@@ -3,9 +3,9 @@ import { birthDate, profileUpdated } from '@/lib/profile'
 
 export const baseUrl = 'https://harrisongwinnett.com'
 export const personId = `${baseUrl}/#person`
-export const siteTitle = 'Harrison Gwinnett | Founder of tradrs.tv'
+export const siteTitle = 'Harrison Gwinnett | Founder of Aarvo'
 export const siteDescription =
-  'Harrison Gwinnett is the founder of tradrs.tv and develops aarvo alongside it. He exited Watchlotto at 22 and co-founded TGE Ventures.'
+  'Harrison Gwinnett is the founder of Aarvo. He exited Watchlotto at 22 and co-founded TGE Ventures.'
 export const socialImage = {
   url: `${baseUrl}/harrison-gwinnett-headshot.jpg`,
   width: 880,
